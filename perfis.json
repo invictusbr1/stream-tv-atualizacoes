@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-12T01:28:48.617Z",
+ "atualizadoEm": "2026-11-23T02:58:02.452Z",
  "perfis": [
   {
    "id": "fenixflix-fenixhub",
@@ -179,6 +179,64 @@
     }
    ],
    "cacadaPor": "Quem Ama Cuida · T1 E141"
+  },
+  {
+   "id": "zeus",
+   "nome": "Zeus",
+   "nota": 7.4,
+   "dublado": true,
+   "qualidade": "720p",
+   "tipos": [
+    "tv"
+   ],
+   "urlTv": "https://zeus-br.shardweb.app/stream/series/{imdb}:{temporada}:{episodio}.json",
+   "referer": "https://zeus-br.shardweb.app/",
+   "origem": "caçada por título (catálogo de addons)",
+   "stremio": true,
+   "ativo": true,
+   "medidoEm": "2026-11-23T02:52:24.145Z",
+   "passos": [
+    {
+     "tipo": "json",
+     "caminho": "streams[0].url"
+    }
+   ],
+   "soAnime": true,
+   "evidencia": "Naruto 1x1: áudio ouvido em português (transcrição) · 720p | One Piece 1x1: áudio ouvido em português (transcrição) · 720p | Demon Slayer 1x1: áudio ouvido em português (transcrição) · 720p",
+   "provas": [
+    {
+     "amostra": "Naruto 1x1",
+     "ok": true,
+     "url": "https://nsrv.classotaku.app/file/classgg/6915/1.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    },
+    {
+     "amostra": "One Piece 1x1",
+     "ok": true,
+     "url": "https://nsrv.classotaku.app/file/classgg/750/ep01.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    },
+    {
+     "amostra": "Demon Slayer 1x1",
+     "ok": true,
+     "url": "https://nsrv.classotaku.app/file/classgg/545/1.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    }
+   ],
+   "adicionadaPor": "link manual",
+   "adicionadaEm": "2026-11-23T02:53:16.905Z"
   }
  ],
  "listasTv": [
