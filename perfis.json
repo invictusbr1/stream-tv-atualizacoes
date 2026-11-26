@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-23T02:58:02.452Z",
+ "atualizadoEm": "2026-11-26T14:51:16.640Z",
  "perfis": [
   {
    "id": "fenixflix-fenixhub",
@@ -237,6 +237,64 @@
    ],
    "adicionadaPor": "link manual",
    "adicionadaEm": "2026-11-23T02:53:16.905Z"
+  },
+  {
+   "id": "nika",
+   "nome": "Nika",
+   "nota": 7.4,
+   "dublado": true,
+   "qualidade": "720p",
+   "tipos": [
+    "tv"
+   ],
+   "urlTv": "https://b4b91c1c2864-nika.baby-beamup.club/stream/series/{imdb}:{temporada}:{episodio}.json",
+   "referer": "https://b4b91c1c2864-nika.baby-beamup.club/",
+   "origem": "caçada por título (catálogo de addons)",
+   "stremio": true,
+   "ativo": true,
+   "medidoEm": "2026-11-26T14:49:46.032Z",
+   "passos": [
+    {
+     "tipo": "json",
+     "caminho": "streams[0].url"
+    }
+   ],
+   "soAnime": true,
+   "evidencia": "Naruto 1x1: áudio ouvido em português (transcrição) · 720p | One Piece 1x1: áudio ouvido em português (transcrição) · 720p | Demon Slayer 1x1: áudio ouvido em português (transcrição) · 720p",
+   "provas": [
+    {
+     "amostra": "Naruto 1x1",
+     "ok": true,
+     "url": "https://cdn.animestvs.org/dublados/hd3/102746.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    },
+    {
+     "amostra": "One Piece 1x1",
+     "ok": true,
+     "url": "https://cdn.animestvs.org/dublados/hd3/127760.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    },
+    {
+     "amostra": "Demon Slayer 1x1",
+     "ok": true,
+     "url": "https://cdn.animestvs.org/dublados/hd3/121808.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    }
+   ],
+   "adicionadaPor": "link manual",
+   "adicionadaEm": "2026-11-26T14:50:30.231Z"
   }
  ],
  "listasTv": [
