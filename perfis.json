@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-26T14:51:16.640Z",
+ "atualizadoEm": "2026-12-02T02:20:04.036Z",
  "perfis": [
   {
    "id": "fenixflix-fenixhub",
@@ -547,9 +547,9 @@
    "base": "https://torrentsdb.com",
    "nome": "TorrentsDB",
    "ativo": true,
-   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +6, Dandadan T1E2 +3 (3 dub), Jujutsu Kaisen T1E3 +27 (5 dub), Solo Leveling T1E4 +7, Demon Slayer T1E1 +10 (3 dub), S",
-   "novos": 15,
-   "aprovadaEm": "2026-11-08T13:24:01.500Z"
+   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +4, Dandadan T1E2 +2 (2 dub), Jujutsu Kaisen T1E3 +9 (3 dub), Solo Leveling T1E4 +3, Demon Slayer T1E1 +7 (2 dub), Spy",
+   "novos": 9,
+   "aprovadaEm": "2026-12-02T02:19:35.241Z"
   },
   {
    "base": "https://mico-leao-dublado-apiv-2.vercel.app",
@@ -623,11 +623,11 @@
    "base": "https://torrentsdb.com",
    "nome": "TorrentsDB",
    "ativo": true,
-   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +6, Dandadan T1E2 +3 (3 dub), Jujutsu Kaisen T1E3 +27 (5 dub), Solo Leveling T1E4 +7, Demon Slayer T1E1 +10 (3 dub), S",
-   "novos": 111,
-   "legendado": 96,
-   "dublado": 15,
-   "aprovadaEm": "2026-11-08T13:24:01.495Z"
+   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +4, Dandadan T1E2 +2 (2 dub), Jujutsu Kaisen T1E3 +9 (3 dub), Solo Leveling T1E4 +3, Demon Slayer T1E1 +7 (2 dub), Spy",
+   "novos": 81,
+   "legendado": 72,
+   "dublado": 9,
+   "aprovadaEm": "2026-12-02T02:19:35.231Z"
   },
   {
    "base": "https://omnistream-stremio.vercel.app",
