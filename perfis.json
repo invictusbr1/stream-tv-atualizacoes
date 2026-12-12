@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-12T00:39:29.982Z",
+ "atualizadoEm": "2026-12-12T00:56:27.805Z",
  "perfis": [
   {
    "id": "fenixflix-fenixhub",
@@ -354,6 +354,59 @@
    ],
    "cacadaPor": "Maxton Hall - O Mundo Entre Nós · T1 E1",
    "falhasDeValidacao": 0
+  },
+  {
+   "id": "king-cine",
+   "nome": "King Cine",
+   "nota": 7.2,
+   "dublado": true,
+   "qualidade": "1080p",
+   "tipos": [
+    "movie",
+    "tv"
+   ],
+   "urlMovie": "https://king-cine.onrender.com/stream/movie/{imdb}.json",
+   "urlTv": "https://king-cine.onrender.com/stream/series/{imdb}:{temporada}:{episodio}.json",
+   "referer": "https://king-cine.onrender.com/",
+   "origem": "caçada por título (catálogo de addons)",
+   "stremio": true,
+   "ativo": true,
+   "medidoEm": "2026-12-12T00:41:59.368Z",
+   "passos": [
+    {
+     "tipo": "json",
+     "caminho": "streams[0].url"
+    }
+   ],
+   "evidencia": "A Nobreza do Amor 1x190: faixa de áudio em português (padrão do arquivo) · 1080p | Coração Acelerado 1x174: faixa de áudio em português (padrão do arquivo) · 1080p",
+   "provas": [
+    {
+     "amostra": "A Nobreza do Amor 1x190",
+     "ok": true,
+     "url": "https://0d3ee512ddb2064db8c1eafc41b678e9.r2.cloudflarestorage.com/cinevods/series/301557/t1/e190.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=b02f9905b29b2d207e128199382f2fb9%2F20261212%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261212T004136Z&X-Amz-Expires=18000&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22A%20Nobreza%20do%20Amor.mp4%22&response-content-type=video%2Fmp4&X-Amz-Signature=f9528419ac7aef971c5a3edf2a6cb2caffc51c8f5057b2263f7f0e431923c91e",
+     "altura": 1080,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "faixa de áudio em português (padrão do arquivo)",
+     "motivo": ""
+    },
+    {
+     "amostra": "Quem Ama Cuida 1x173",
+     "ok": false,
+     "motivo": "não achei o vídeo"
+    },
+    {
+     "amostra": "Coração Acelerado 1x174",
+     "ok": true,
+     "url": "https://0d3ee512ddb2064db8c1eafc41b678e9.r2.cloudflarestorage.com/cinevods/series/301174/t1/e174.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=b02f9905b29b2d207e128199382f2fb9%2F20261212%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261212T004206Z&X-Amz-Expires=18000&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Cora%C3%A7%C3%A3o%20Acelerado.mp4%22&response-content-type=video%2Fmp4&X-Amz-Signature=73e219d88a019628ff2f952b052dca23a886cb33b17c4509abc3533e0978f430",
+     "altura": 1080,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "faixa de áudio em português (padrão do arquivo)",
+     "motivo": ""
+    }
+   ],
+   "cacadaPor": "A Nobreza do Amor 1x190"
   }
  ],
  "listasTv": [
@@ -606,9 +659,9 @@
    "base": "https://torrentsdb.com",
    "nome": "TorrentsDB",
    "ativo": true,
-   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +4, Dandadan T1E2 +2 (2 dub), Jujutsu Kaisen T1E3 +9 (3 dub), Solo Leveling T1E4 +3, Demon Slayer T1E1 +7 (2 dub), Spy",
-   "novos": 9,
-   "aprovadaEm": "2026-12-02T02:19:35.241Z"
+   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +4, Dandadan T1E2 +2 (2 dub), Jujutsu Kaisen T1E3 +10 (4 dub), Solo Leveling T1E4 +3, Demon Slayer T1E1 +7 (2 dub), Sp",
+   "novos": 10,
+   "aprovadaEm": "2026-12-12T00:56:04.549Z"
   },
   {
    "base": "https://mico-leao-dublado-apiv-2.vercel.app",
@@ -682,11 +735,11 @@
    "base": "https://torrentsdb.com",
    "nome": "TorrentsDB",
    "ativo": true,
-   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +4, Dandadan T1E2 +2 (2 dub), Jujutsu Kaisen T1E3 +9 (3 dub), Solo Leveling T1E4 +3, Demon Slayer T1E1 +7 (2 dub), Spy",
-   "novos": 81,
+   "motivo": "anime novo pronto na TorBox: Frieren T1E5 +4, Dandadan T1E2 +2 (2 dub), Jujutsu Kaisen T1E3 +10 (4 dub), Solo Leveling T1E4 +3, Demon Slayer T1E1 +7 (2 dub), Sp",
+   "novos": 82,
    "legendado": 72,
-   "dublado": 9,
-   "aprovadaEm": "2026-12-02T02:19:35.231Z"
+   "dublado": 10,
+   "aprovadaEm": "2026-12-12T00:56:04.543Z"
   },
   {
    "base": "https://omnistream-stremio.vercel.app",
