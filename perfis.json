@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-02T02:20:04.036Z",
+ "atualizadoEm": "2026-12-12T00:39:29.982Z",
  "perfis": [
   {
    "id": "fenixflix-fenixhub",
@@ -295,6 +295,65 @@
    ],
    "adicionadaPor": "link manual",
    "adicionadaEm": "2026-11-26T14:50:30.231Z"
+  },
+  {
+   "id": "bxstreams",
+   "nome": "BXStreams",
+   "nota": 7.4,
+   "dublado": true,
+   "qualidade": "720p",
+   "tipos": [
+    "movie",
+    "tv"
+   ],
+   "urlMovie": "https://bxteam.cloud/stream/movie/{imdb}.json",
+   "urlTv": "https://bxteam.cloud/stream/series/{imdb}:{temporada}:{episodio}.json",
+   "referer": "https://bxteam.cloud/",
+   "origem": "caçada por título (catálogo de addons)",
+   "stremio": true,
+   "ativo": true,
+   "medidoEm": "2026-12-12T00:38:40.132Z",
+   "passos": [
+    {
+     "tipo": "json",
+     "caminho": "streams[0].url"
+    }
+   ],
+   "evidencia": "Maxton Hall - O Mundo Entre Nós · T1 E1: faixa de áudio em português (padrão do arquivo) · 720p | Breaking Bad 1x2: áudio ouvido em português (transcrição) · 720p | Stranger Things 1x2: faixa de áudio em português (padrão do arquivo) · 720p",
+   "provas": [
+    {
+     "amostra": "Maxton Hall - O Mundo Entre Nós · T1 E1",
+     "ok": true,
+     "url": "https://ultrap.top/series/20264971122150/0110544001/352243.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "faixa de áudio em português (padrão do arquivo)",
+     "motivo": ""
+    },
+    {
+     "amostra": "Breaking Bad 1x2",
+     "ok": true,
+     "url": "https://ultrap.top/series/20264971122150/0110544001/667741.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "áudio ouvido em português (transcrição)",
+     "motivo": ""
+    },
+    {
+     "amostra": "Stranger Things 1x2",
+     "ok": true,
+     "url": "https://ultrap.top/series/20264971122150/0110544001/656828.mp4",
+     "altura": 720,
+     "dublado": true,
+     "atendePadrao": true,
+     "evidencia": "faixa de áudio em português (padrão do arquivo)",
+     "motivo": ""
+    }
+   ],
+   "cacadaPor": "Maxton Hall - O Mundo Entre Nós · T1 E1",
+   "falhasDeValidacao": 0
   }
  ],
  "listasTv": [
